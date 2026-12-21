@@ -43,5 +43,8 @@ web apps, enterprise platforms and IoT-connected products for real clients.
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajendraprabhumuthu&layout=compact&hide_border=true" />
 </p>
 
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+
 ### 📫 Let's connect
 Open to **Software Engineer / Fullstack Developer** roles. Reach me on [LinkedIn](https://www.linkedin.com/in/rajendraprabhumuthu/) or at `rajendraprabhumuthu@gmail.com`.
